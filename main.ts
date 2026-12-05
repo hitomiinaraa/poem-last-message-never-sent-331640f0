@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+// Before the ferry stirs, harbour water keeps a silver pause along the piles.
 
 const poem = `Typing...
 
